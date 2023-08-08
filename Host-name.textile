@@ -1,0 +1,28 @@
+<html>
+<head>
+  <title>Instagram Verified Badge</title>
+</head>
+<body>
+  <div class="instagram-verified-badge">
+    <img src="https://www.instagram.com/static/images/ico/favicon-192.png/68d99ba29cc8.png" alt="Instagram Verified Badge" />
+  </div>
+  <style>
+    .instagram-verified-badge {
+      position: relative;
+      width: 40px;
+      height: 40px;
+      background-color: #003569;
+      border-radius: 50%;
+      padding-top: 8px;
+    }
+    .instagram-verified-badge img {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+    }
+  </style>
+</body>
+</html>https://www.instagram.com/static/images/ico/favicon-192.png/68d99ba29cc8.png
